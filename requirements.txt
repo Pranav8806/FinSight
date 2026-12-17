@@ -1,0 +1,52 @@
+# Backend
+Flask
+Flask-SQLAlchemy
+Flask-Login
+Flask-Cors
+Werkzeug
+
+# Database
+SQLAlchemy
+
+# Data Processing
+numpy
+pandas
+
+# Data Visualization
+matplotlib
+plotly
+
+# Machine Learning
+scikit-learn
+joblib
+
+# PDF Processing
+PyMuPDF
+pdfplumber
+reportlab
+
+# OCR
+pytesseract
+Pillow
+
+# RAG and Generative AI
+langchain
+langchain-community
+langchain-text-splitters
+langchain-openai
+faiss-cpu
+sentence-transformers
+
+# API and HTTP Requests
+requests
+python-dotenv
+
+# Frontend / Dashboard
+streamlit
+streamlit-extras
+
+# Validation
+email-validator
+
+# Testing
+pytest
